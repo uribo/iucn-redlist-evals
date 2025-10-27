@@ -1,0 +1,11 @@
+README.html
+*_files/
+*_cache/
+*.eval
+_targets.yaml
+*.zip
+data-raw/backbone-current/
+data-raw/evals/
+.Renviron
+.env
+__pycache__/
